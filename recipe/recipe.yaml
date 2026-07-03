@@ -1,6 +1,6 @@
 context:
   name: sofa-cosserat
-  version: "25.12.00"
+  version: "26.06"
   major_minor: ${{ (version | split('.'))[:2] | join('.') }}
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/SofaDefrost/Cosserat/archive/refs/tags/release-v${{ major_minor }}.tar.gz
-  sha256: 1811798b96eeb276bd34d309ff65010b1357fb1c221849862e5022fb46bd5139
+  sha256: 6229761321db3d355b5d598ff4fbd5d67b18e89ee1feb22ba9d7f30837913b72
 
 build:
   number: 0
@@ -32,7 +32,7 @@ requirements:
     # sofa-cosserat is a devel library so it needs sofa-devel at runtime
     - sofa-devel ${{ major_minor }}.*
     - eigen
-    - libboost-headers    
+    - libboost-headers
     - python
   run_exports:
     - ${{ pin_subpackage(name, upper_bound='x.x') }}
