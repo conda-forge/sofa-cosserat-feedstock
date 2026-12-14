@@ -12,7 +12,7 @@ source:
   sha256: 1811798b96eeb276bd34d309ff65010b1357fb1c221849862e5022fb46bd5139
 
 build:
-  number: 1
+  number: 2
 
 requirements:
   build:
@@ -27,6 +27,7 @@ requirements:
     - eigen
     - libboost-headers
     - pybind11
+    - pybind11-abi
     - python
   run:
     # sofa-cosserat is a devel library so it needs sofa-devel at runtime
