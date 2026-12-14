@@ -12,7 +12,7 @@ source:
   sha256: 1811798b96eeb276bd34d309ff65010b1357fb1c221849862e5022fb46bd5139
 
 build:
-  number: 0
+  number: 1
 
 requirements:
   build:
@@ -32,7 +32,7 @@ requirements:
     # sofa-cosserat is a devel library so it needs sofa-devel at runtime
     - sofa-devel ${{ major_minor }}.*
     - eigen
-    - libboost-headers    
+    - libboost-headers
     - python
   run_exports:
     - ${{ pin_subpackage(name, upper_bound='x.x') }}
